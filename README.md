@@ -1,0 +1,38 @@
+# Real or generated?
+
+Real or generated?
+
+What deepfakes are, how to spot them, and a detector you can try on any image.
+
+This is the Shopify theme section version of that page. It shows the ai and deepfake detector widget from FaceSeek, so visitors can try the check without leaving.
+
+Prefer not to host anything? https://faceecho.com is a hosted option.
+
+## Get it running
+
+- [ ] Add `sections/faceseek-widget.liquid` and `templates/page.face-check.json` to your theme.
+- [ ] Create a page and pick the `face-check` template.
+- [ ] Set the referral code in the theme editor.
+
+```bash
+# theme editor: Pages, then the face-check template
+```
+
+## The snippet
+
+```html
+<script src="https://www.faceseek.online/ai-widget.js" data-ref="YOURCODE"></script>
+<p style="font:12px/1.4 sans-serif;text-align:center;margin:6px 0">Powered by <a href="https://www.faceseek.online/ai-image-detector" target="_blank" rel="noopener">FaceSeek</a> — free AI &amp; deepfake detector</p>
+```
+
+## Notes
+
+A `faceseek-widget` section with settings for heading, referral code and which widget to show, plus a page template that uses it.
+
+- Shopify may block third-party scripts on checkout pages; keep this on a normal page.
+- Theme app extensions are the long-term route; this is the quick theme-section way.
+
+Face search can be misused. Use it on your own photos or with permission, and read the service's terms. See [docs/NOTES.md](docs/NOTES.md).
+
+---
+Early. It does what is described here and little else. MIT licensed.
